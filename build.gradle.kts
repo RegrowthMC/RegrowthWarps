@@ -23,7 +23,7 @@ dependencies {
     implementation("org.lushplugins:LushLib:1.0.2")
     implementation("org.lushplugins.lushlib:jackson:1.0.2")
     implementation("org.lushplugins:StorageHandler:0.0.6")
-    implementation("io.github.revxrsal:lamp.common:4.0.1")
+    implementation("io.github.revxrsal:lamp.common:4.0.2")
     implementation("io.github.revxrsal:lamp.bukkit:4.0.1")
     implementation("org.lushplugins.guihandler:GuiHandler:5.0.0")
     implementation("org.lushplugins.guihandler:GuiHandler-config:5.0.0")
